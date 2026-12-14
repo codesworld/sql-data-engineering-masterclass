@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+datasets/**/raw/*
+!datasets/**/raw/.gitkeep
+.mysql/
+reports/local/
+__pycache__/
+.venv/
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Small, licensed Chinook fixture intentionally included in the repository.
+!datasets/chinook/raw/Chinook_MySql.sql
+!datasets/chinook/raw/LICENSE.md
+!datasets/chinook/raw/manifest.json
+
+*.duckdb
+*.duckdb.wal
+**/dbt_course/target/
+**/dbt_course/logs/
+**/dbt_course/dbt_packages/
+**/dbt_course/.user.yml
+.pytest_cache/
+
+# Personal exercises and local progress
+/practice/

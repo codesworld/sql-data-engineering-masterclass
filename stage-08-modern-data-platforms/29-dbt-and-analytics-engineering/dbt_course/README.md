@@ -1,0 +1,2 @@
+# Local dbt practice
+Use an isolated Python environment with dbt-duckdb installed. From this folder run `dbt build --profiles-dir .`. The seed replaces a live warehouse connection for this lab. Inspect target/compiled to see how ref resolves relations. Both customers should contribute 30. Change one seed amount, rebuild and inspect the failing test, then restore the amount and rebuild. Use the parent MySQL exercises for the full Northwind source.

@@ -1,0 +1,14 @@
+name: sql-masterclass-chinook
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - chinook-data:/var/lib/mysql
+      - ./raw/Chinook_MySql.sql:/docker-entrypoint-initdb.d/01-chinook.sql:ro
+      - ../..:/course:ro
+volumes:
+  chinook-data:

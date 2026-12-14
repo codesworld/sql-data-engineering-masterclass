@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/lerocha/chinook-database",
+  "version": "1.4.5 (SQL header)",
+  "commit": null,
+  "origin": "User-provided Chinook_MySql.sql; copied byte-for-byte on 2026-12-14. Upstream commit not independently established.",
+  "license_source": "https://raw.githubusercontent.com/lerocha/chinook-database/master/LICENSE.md",
+  "sha256": {
+    "Chinook_MySql.sql": "02a1835417c3ea19bff64e1d1f22be738ce51b3f88b0473c24eebff9a3ccde4b",
+    "LICENSE.md": "1dc24a3da1af5bf313813cfe95ee1002b8317646496bc6fa6eacba666e02c0c0"
+  }
+}

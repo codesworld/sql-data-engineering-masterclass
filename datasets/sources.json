@@ -1,0 +1,33 @@
+{
+  "northwind": {
+    "url": "https://codeload.github.com/dalers/mywind/zip/refs/heads/master",
+    "files": {
+      "mywind-master/LICENSE": "0d1b41d70ec1117c1d7a63cbee7c534bce98cfd688db313e2bf119bf0dc00e35",
+      "mywind-master/northwind-data.sql": "4c6cd29da9db41be7302defb9a8460ac0c5095f35adb3e1979ee60c4c3074c2e",
+      "mywind-master/northwind.sql": "04db6a33deb6b0ca914abee4e67388f3144caca2f08eedb67b5f57f47d0cdfe6"
+    }
+  },
+  "employees": {
+    "url": "https://codeload.github.com/datacharmer/test_db/zip/refs/heads/master",
+    "files": {
+      "test_db-master/README.md": "8165403df9a726c4b6fe0b9172c60a85370a12004c0591387e38134f038d39ce",
+      "test_db-master/employees.sql": "cfe3f89f7b21326c516ba65d253e35e795877e9bb60c388520d915f348403a9a",
+      "test_db-master/load_departments.dump": "2271cfef20852e395ec72ce269a119b2c799a973a9277c971409ea53d5a17cfa",
+      "test_db-master/load_dept_emp.dump": "52cc6dbc1b139254533264bd5d44a6012377f34ecf1eef693ddfb349aeb40ed6",
+      "test_db-master/load_dept_manager.dump": "d9cff691f09f2399f5490e435deb8c932946246aaf483b8f1cbef0bc556aa1dc",
+      "test_db-master/load_employees.dump": "ba004ebc5fcdad59544fd8ced262d1793ca02c7936c5d7668a355c6a683d6fa8",
+      "test_db-master/load_salaries1.dump": "aa485ea7b1553f1660d6db5a93e9ede0a0c182cb923f9471a39594f7ca967c5b",
+      "test_db-master/load_salaries2.dump": "cad589bff736cb575358d7806e4e4a13e28a2e9c714c2fb51fbe4db74a5706fa",
+      "test_db-master/load_salaries3.dump": "75fc473d2472341fbfd635d6f4853c63645051829a9c7a1a18ee819fe5816f45",
+      "test_db-master/load_titles.dump": "dcd382989c46719e1e216ffef4919483f0f71d52da517c37c22d39cdaf9bc044",
+      "test_db-master/show_elapsed.sql": "6b1c558e038b5adaec0677e48dd1a6e5e5231acb27d696885d9da33e8a3402b2"
+    }
+  },
+  "sakila": {
+    "url": "https://downloads.mysql.com/docs/sakila-db.zip",
+    "files": {
+      "sakila-db/sakila-data.sql": "8c228c678cec6ea9e5145ea868f48be87982252e806a547dcddb67758cadf174",
+      "sakila-db/sakila-schema.sql": "b32170e1e2ad5828749b61a5ec896155bcd143104b076e5ee8a3a3b013f44915"
+    }
+  }
+}

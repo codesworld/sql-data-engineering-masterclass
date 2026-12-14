@@ -1,0 +1,7 @@
+course_retail:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: course_local.duckdb
+      threads: 1
